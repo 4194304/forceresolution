@@ -1,0 +1,15 @@
+[
+{
+  "modid": "forceresolution",
+  "name": "Force Resolution",
+  "description": "Mod to force game resolution",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Skeletor (4194304)"],
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
